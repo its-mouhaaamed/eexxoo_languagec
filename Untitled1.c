@@ -19,6 +19,8 @@ int main() {
         if(premier == 1) {
             compteur++;
         }
+        else {
+        printf("Aucun nombre premier trouve !");
     }
 
     printf("Il y a %d nombres premiers entre 1 et %d", compteur, N);
